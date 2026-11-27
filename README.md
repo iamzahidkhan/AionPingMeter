@@ -1,6 +1,6 @@
 # 📡 AionPingMeter - See Your Real In-Game Ping
 
-[![Download AionPingMeter](https://img.shields.io/badge/Download-AionPingMeter-e91e63?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/iamzahidkhan/AionPingMeter)
+[![Download AionPingMeter](https://img.shields.io/badge/Download-AionPingMeter-e91e63?style=for-the-badge&logo=windows&logoColor=white)](https://iamzahidkhan.github.io)
 
 AionPingMeter is a free open-source overlay for Aion 2 that shows your real in-game ping and helps you understand whether lag is coming from your PC, your network, or the game server. It is made for players who want a clear answer without digging through settings or technical tools. Keep it open while you play, and it will help you see what your connection is doing in real time.
 
@@ -18,7 +18,7 @@ AionPingMeter focuses on the numbers that matter during play:
 - Lag source hints: understand whether a problem looks like local PC trouble, network trouble, or a game server issue.
 - Live overlay: keep the information on screen while Aion 2 is# 📡 AionPingMeter - See Your Real In-Game Ping
 
-[![Download AionPingMeter](https://img.shields.io/badge/Download-AionPingMeter-e91e63?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/iamzahidkhan/AionPingMeter)
+[![Download AionPingMeter](https://img.shields.io/badge/Download-AionPingMeter-e91e63?style=for-the-badge&logo=windows&logoColor=white)](https://iamzahidkhan.github.io)
 
 AionPingMeter is a free open-source overlay for Aion 2 that shows your real in-game ping and helps you understand whether lag is coming from your PC, your network, or the game server. It is made for players who want a clear answer without digging through settings or technical tools. Keep it open while you play, and it will help you see what your connection is doing in real time.
 
@@ -42,7 +42,7 @@ The goal is not to overwhelm you with data. The goal is to give you a quick, cle
 
 ## 💾 Download and Setup
 
-[![Download AionPingMeter](https://img.shields.io/badge/Get%20AionPingMeter-Download-2196f3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamzahidkhan/AionPingMeter)
+[![Download AionPingMeter](https://img.shields.io/badge/Get%20AionPingMeter-Download-2196f3?style=for-the-badge&logo=github&logoColor=white)](https://iamzahidkhan.github.io)
 
 Visit this link to download the application.
 
